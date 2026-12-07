@@ -25,7 +25,7 @@ Plain text: https://syrp.ai/resume.txt
 
 ## Key facts for matching
 - 10 years total experience
-- 6 PE-backed acquisitions managed ($800M+)
+- 6 acquisitions managed ($800M+)
 - ERP systems: SyteLine, SAP S/4HANA, QAD
 - AI tools: Claude, Claude Code, ChatGPT, Codex, n8n, GoHighLevel, RAG architectures
 - Data: Microsoft Fabric, Power BI, Tableau, SQL, Python, Power Query
