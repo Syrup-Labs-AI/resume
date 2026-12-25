@@ -7,7 +7,7 @@ linkedin.com/in/alanjkarp | github.com/Syrup-Labs-AI | syrp.ai/resume
 SEEKING: Director or Senior Manager level roles in AI program management, enterprise transformation, business operations, or AI operations. Remote or hybrid. Greater Philadelphia area.
 
 PROFESSIONAL OVERVIEW
-Director of Business Operations and AI Enablement with 10 years of experience across industrial platforms, manufacturing operations, and agentic AI systems. Founded Syrup Labs AI to build and deploy practical agentic systems, lead capture workflows, and automation infrastructure for small businesses. Previously at DwyerOmega (industrial sensors, instrumentation, and semiconductor manufacturer), drove cross-functional execution across ERP/MRP, AMS, CRM/MarTech, and enterprise reporting through 6 acquisitions ($800M+). MBA, Villanova (Strategy, Analytics, AI/ML). B.S. Chemical Engineering, UMBC. APICS CSCP.
+Director of Business Operations and AI Enablement working across industrial platforms, manufacturing operations, and agentic AI systems since 2017. Currently at Syrup Labs AI, building and deploying practical agentic systems, lead capture workflows, and automation infrastructure for small businesses. Previously at DwyerOmega (industrial sensor and instrumentation manufacturer), drove cross-functional execution across ERP/MRP, AMS, CRM/MarTech, and enterprise reporting through 6 acquisitions ($800M+). MBA, Villanova (Strategy, Analytics, AI/ML). B.S. Chemical Engineering, UMBC. APICS CSCP.
 
 TECHNICAL SKILLS
 AI Automation: Agentic Workflow Architecture, AI Agent Design, Prompt Engineering, RAG Knowledge Bases, Low-Code Automation, AI Concierge Systems, Lead Capture & Routing, n8n, HubSpot, Gemini, Claude, Claude Code, ChatGPT, Codex, AutoResearch AI, Obsidian, Google Workspace Automation
@@ -32,7 +32,7 @@ AI automation consultancy building and deploying agentic systems, lead capture w
 
 DWYEROMEGA | Chadds Ford, PA
 AI and Enterprise Transformation Manager | Jan 2024 - Feb 2026
-PE-backed industrial sensors, instrumentation, and semiconductor manufacturer; enterprise transformation spanning ERP/MRP, AMS, CRM/MarTech, and enterprise BI.
+PE-backed industrial sensor and instrumentation manufacturer; enterprise transformation spanning ERP/MRP, AMS, CRM/MarTech, and enterprise BI.
 - Managed execution for 6 acquisitions and consolidations valued at $800M+ into core ERP/MRP landscape.
 - Owned enterprise reporting governance across global orders, sales, pricing, quality, and inventory.
 - Directed an offshore vendor team.
@@ -52,11 +52,11 @@ Automation, analytics, and continuous improvement in sensor and wire manufacturi
 
 EDUCATION
 Villanova University | MBA, Strategic Management, Analytics & AI/ML | 2022 to 2025 | GPA 4.0 | Beta Gamma Sigma
-University of Maryland, Baltimore County | B.S. Chemical Engineering | 2010-2016
+University of Maryland, Baltimore County | B.S. Chemical Engineering | 2010 to 2016
 
 CERTIFICATIONS
 APICS CSCP | Atlassian Agile Project Management Professional | Google Cybersecurity Professional | Lean Six Sigma Green Belt (Drexel) | ISO 9001 Foundation | Value Analysis & Value Engineering (Lean Focus)
 
 VOLUNTEERING
 National Multiple Sclerosis Society - Bike MS rider and volunteer since 2003; raised $30,000+ for MS research.
-Little Thistle Farms - Co-Founder and Operator, 2-acre organic heirloom farm LLC, Chadds Ford PA, 2023-present.
+Little Thistle Farms - Co-Founder and Operator, 1-acre farm LLC, Chadds Ford PA: seed garlic, elderberry and greenhouse seedlings, 2023 to present.
