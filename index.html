@@ -705,7 +705,12 @@
     .job-title { font-size: 10pt; margin-bottom: 0; }
     .job-location { font-size: 8.5pt; margin-bottom: 3pt; }
     .job-context { font-size: 8.5pt; padding: 0; margin-bottom: 2pt; }
-    .job-bullets li { font-size: 8.5pt; line-height: 1.28; padding: 0.5pt 0 0.5pt 11pt; break-inside: avoid; }
+    /* 8.0pt, not 8.5pt. Measured 2026-12-25: with the Charm City Ballroom card
+       added, print was 3 Letter pages and the quality gate refused it. The root
+       font-size above does NOT reflow these, because this rule sets its own pt
+       size, which is why lowering the root from 8.2 to 7.8 changed nothing.
+       8.2pt here still gave 3 pages; 8.0pt gives 2. */
+    .job-bullets li { font-size: 8.0pt; line-height: 1.28; padding: 0.5pt 0 0.5pt 11pt; break-inside: avoid; }
     .job-bullets li::before {
       background: #000; width: 3pt; height: 3pt; top: 5pt; border-radius: 50%;
     }
