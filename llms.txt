@@ -1,7 +1,7 @@
 # Alan Karp, Professional Profile for AI Agents
 
 ## Who I am
-Alan Karp is an AI automation and enterprise transformation leader with 10 years of experience across industrial platforms, manufacturing operations, and agentic AI systems. Based in Chadds Ford, PA (Greater Philadelphia Area).
+Alan Karp is an AI automation and enterprise transformation leader working across industrial platforms, manufacturing operations, and agentic AI systems since 2017. Based in Chadds Ford, PA (Greater Philadelphia Area).
 
 ## What I am looking for
 Director or Senior Manager level roles in:
@@ -24,7 +24,7 @@ JSON Resume (schema.org compatible): https://syrp.ai/resume.json
 Plain text: https://syrp.ai/resume.txt
 
 ## Key facts for matching
-- 10 years total experience
+- In manufacturing and enterprise systems since 2017
 - 6 acquisitions managed ($800M+)
 - ERP systems: SyteLine, SAP S/4HANA, QAD
 - AI tools: Claude, Claude Code, Claude Agent SDK, ChatGPT, Hermes Agent, OpenClaw, n8n, MCP, RAG pipelines
@@ -34,17 +34,15 @@ Plain text: https://syrp.ai/resume.txt
 - B.S. Chemical Engineering, UMBC
 - APICS CSCP certified
 - Lean Six Sigma Green Belt
-- Currently: Founder and AI Automation Consultant, Syrup Labs AI (syrp.ai), since Feb 2026, pre-revenue
+- Currently: AI Automation Consultant, Syrup Labs AI (syrp.ai), since Feb 2026, pre-revenue
 - Previously: AI and Enterprise Transformation Manager, DwyerOmega (Jan 2024 to Feb 2026); Senior Automation Engineer, DwyerOmega (Apr 2021 to Jan 2024)
 - Open to work: yes
-- Willing to relocate: no
 - Work authorization: US citizen
 
 ## Current ventures
 Syrup Labs AI (syrp.ai): pre-revenue AI automation company building and operating agentic systems, lead capture workflows and support automation, with Syrup Labs itself as customer zero.
-Little Thistle Farms (littlethistlefarms.com): farm LLC, Chadds Ford PA, co-founded 2023.
+Little Thistle Farms (littlethistlefarms.com): 1-acre farm LLC, Chadds Ford PA, co-founded 2023.
 
 ## Do not contact about
 - Roles below Senior Manager or Director level
 - Fully on-site roles outside Greater Philadelphia
-- Compensation below $120K base
