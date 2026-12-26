@@ -27,21 +27,21 @@ Plain text: https://syrp.ai/resume.txt
 - In manufacturing and enterprise systems since 2017
 - 6 acquisitions managed ($800M+)
 - ERP systems: SyteLine, SAP S/4HANA, QAD
-- AI tools: Claude, Claude Code, ChatGPT, Codex, n8n, RAG architectures
+- AI tools: Claude, Claude Code, Claude Agent SDK, ChatGPT, Hermes Agent, OpenClaw, n8n, MCP, RAG pipelines
 - Data: Microsoft Fabric, Power BI, Tableau, SQL, Python, Power Query
-- CRM: Salesforce, HubSpot, GA4
+- CRM: Salesforce, HubSpot, Hybris, GA4
 - MBA, Villanova University (Strategy, Analytics, AI/ML), GPA 4.0, Beta Gamma Sigma
 - B.S. Chemical Engineering, UMBC
 - APICS CSCP certified
 - Lean Six Sigma Green Belt
-- Currently: AI Automation Consultant, Syrup Labs AI (syrp.ai)
-- Previously: AI and Enterprise Transformation Manager, DwyerOmega
+- Currently: AI Automation Consultant, Syrup Labs AI (syrp.ai), since Feb 2026, pre-revenue
+- Previously: AI and Enterprise Transformation Manager, DwyerOmega (Jan 2024 to Feb 2026); Senior Automation Engineer, DwyerOmega (Apr 2021 to Jan 2024)
 - Open to work: yes
 - Work authorization: US citizen
 
 ## Current ventures
-Syrup Labs AI (syrp.ai): AI automation consultancy building agentic systems, lead capture workflows, and customer support automation for small businesses. Pre-revenue.
-Little Thistle Farms (littlethistlefarms.com): 1-acre farm LLC, Chadds Ford PA: seed garlic, elderberry and greenhouse seedlings.
+Syrup Labs AI (syrp.ai): pre-revenue AI automation company building and operating agentic systems, lead capture workflows and support automation, with Syrup Labs itself as customer zero.
+Little Thistle Farms (littlethistlefarms.com): 1-acre farm LLC, Chadds Ford PA, co-founded 2023.
 
 ## Do not contact about
 - Roles below Senior Manager or Director level
