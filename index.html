@@ -551,6 +551,14 @@
     margin-bottom: 3px;
   }
 
+  .asof-stamp {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    color: var(--purple);
+    margin: -8px 0 18px;
+  }
+
   .vol-role {
     font-size: 12px;
     color: var(--green);
@@ -825,25 +833,27 @@
   <!-- Workflows, Skills and Agents -->
   <div class="section fade-up">
     <div class="section-label">Workflows, Skills &amp; Agents I Operate</div>
+    <div class="asof-stamp">As of December 24, 2026</div>
     <div class="skills-grid">
       <div class="skill-card">
         <div class="skill-cat">Agents, 31 defined</div>
-        <div class="skill-items"><small>counted 2026-12-24</small></div>
         <div class="skill-items">Named agents, each with a declared model and written for one job: researcher, project manager, backend and frontend engineer, test verifier, validator, brand reviewer, and three adversarial reviewers that exist to refute rather than confirm. I write the brief and check the result; the agents do the building.</div>
       </div>
       <div class="skill-card">
         <div class="skill-cat">Skills, 136 defined</div>
-        <div class="skill-items"><small>counted 2026-12-24</small></div>
         <div class="skill-items">Reusable procedures a person or an agent can invoke by name, written down once so the same job runs the same way each time.</div>
       </div>
       <div class="skill-card">
         <div class="skill-cat">Workflows, 24 CI</div>
-        <div class="skill-items"><small>counted 2026-12-24</small></div>
         <div class="skill-items">Continuous-integration workflows plus session hooks that can refuse work rather than warn about it, including checks for a missing ledger entry, a claim with no file behind it, and a commit that adds a credential file.</div>
       </div>
       <div class="skill-card">
         <div class="skill-cat">Self-testing scripts</div>
         <div class="skill-items">Most scripts carry their own <span style="white-space:nowrap">--selftest</span>, and a check is fed a deliberately broken input to show that it can fail before it is trusted.</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-cat">Recently verified</div>
+        <div class="skill-items">Dec 24, 2026: the agent, skill and workflow counts here, recounted from the code itself.</div>
       </div>
     </div>
   </div>
