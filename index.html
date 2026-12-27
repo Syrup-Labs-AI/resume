@@ -637,7 +637,7 @@
 
   /* Print: a plain, recruiter-ready document. Screen view is unchanged. */
   @media print {
-    @page { size: Letter; margin: 0.38in 0.45in; }
+    @page { size: Letter; margin: 0.3in 0.45in; }
     html, body {
       background: #fff !important;
       color: #000 !important;
@@ -704,7 +704,10 @@
     .skills-grid { display: block; column-count: 2; column-gap: 24pt; }
     .skill-card { padding: 0 0 3pt; break-inside: avoid; display: block; }
     .skill-cat { font-size: 8.5pt; margin-bottom: 1pt; }
-    .skill-items { font-size: 8.5pt; line-height: 1.28; }
+    .skill-items { font-size: 8.5pt; line-height: 1.2; }
+    /* Measured 2026-12-27: the "As of" line and the "Recently verified" card
+       pushed print to 3 Letter pages and the quality gate refused it. */
+    .asof-stamp { margin: 0 0 2pt; font-size: 7.5pt; color: #000 !important; }
 
     /* Experience */
     .job { display: block; margin-bottom: 4pt; padding-bottom: 0; border-bottom: none; }
