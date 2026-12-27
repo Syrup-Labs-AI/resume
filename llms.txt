@@ -1,7 +1,7 @@
 # Alan Karp, Professional Profile for AI Agents
 
 ## Who I am
-Alan Karp is an AI automation and enterprise transformation leader working across industrial platforms, manufacturing operations, and agentic AI systems since 2017. Based in Chadds Ford, PA (Greater Philadelphia Area).
+Alan Karp is an AI automation and enterprise transformation leader working across industrial platforms and manufacturing operations since 2017, and building agentic AI systems since February 2026. Based in Chadds Ford, PA (Greater Philadelphia Area).
 
 ## What I am looking for
 Director or Senior Manager level roles in:
@@ -10,7 +10,7 @@ Director or Senior Manager level roles in:
 - Business operations
 - AI operations
 - Agentic workflow design and deployment
-Remote or hybrid preferred. Greater Philadelphia area or nationwide.
+Based in Greater Philadelphia. Open to remote, hybrid or on-site work, and to relocating for the right role.
 
 ## Contact
 Email: alanjacobkarp@gmail.com
@@ -25,7 +25,7 @@ Plain text: https://syrp.ai/resume.txt
 
 ## Key facts for matching
 - In manufacturing and enterprise systems since 2017
-- 6 acquisitions managed ($800M+)
+- 6 acquisitions managed at DwyerOmega ($800M+)
 - ERP systems: SyteLine, SAP S/4HANA, QAD
 - AI tools: Claude, Claude Code, Claude Agent SDK, ChatGPT, Hermes Agent, OpenClaw, n8n, MCP, RAG pipelines
 - Data: Microsoft Fabric, Power BI, Tableau, SQL, Python, Power Query
@@ -37,6 +37,7 @@ Plain text: https://syrp.ai/resume.txt
 - Currently: AI Automation Consultant, Syrup Labs AI (syrp.ai), since Feb 2026, pre-revenue
 - Previously: AI and Enterprise Transformation Manager, DwyerOmega (Jan 2024 to Feb 2026); Senior Automation Engineer, DwyerOmega (Apr 2021 to Jan 2024)
 - Open to work: yes
+- Willing to relocate: yes, for the right role
 - Work authorization: US citizen
 
 ## Current ventures
@@ -45,4 +46,3 @@ Little Thistle Farms (littlethistlefarms.com): 1-acre farm LLC, Chadds Ford PA, 
 
 ## Do not contact about
 - Roles below Senior Manager or Director level
-- Fully on-site roles outside Greater Philadelphia
